@@ -1,0 +1,26 @@
+.dark_navbar{
+background-color: dimgrey;
+width: 100vw;
+color: white;
+position: sticky;
+  top: 0;
+  z-index: 100
+}
+
+.light_navbar{
+    background-color: antiquewhite;
+    width: 100vw;    
+    position: sticky;
+  top: 0;
+  z-index: 100
+}
+
+.custom_header{
+   height: 100vh;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+.custom_container{
+}
