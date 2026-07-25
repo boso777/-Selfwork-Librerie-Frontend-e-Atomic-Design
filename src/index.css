@@ -1,3 +1,6 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
 .dark_navbar{
 background-color: dimgrey;
 width: 100vw;

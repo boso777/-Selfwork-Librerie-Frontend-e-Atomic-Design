@@ -1,6 +1,6 @@
 import { createBrowserRouter } from "react-router";
 import Layout from '../Views/Layout';
-import Posts from "../Posts";
+import Posts from "../components/Posts";
 import Homepage from "../Views/Homepage";
 import { getAllPostsLoader } from "./loader";
 import { getSinglePostLoader } from "./loader";
